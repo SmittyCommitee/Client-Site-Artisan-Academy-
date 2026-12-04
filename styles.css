@@ -304,3 +304,144 @@ footer p:last-child {
     color: #AEB6BB;
     font-size: 0.85rem;
 }
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 400px;
+        padding: 40px 6%;
+    }
+
+    /* Sections */
+    section {
+        padding: 50px 6%;
+    }
+
+    /* Training cards */
+    .training-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .training-container {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+}
+
+
+/* =================================
+   HAMBURGER NAVIGATION
+================================= */
+
+/* Hide checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Hamburger icon */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Hamburger lines */
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+
+/* =================================
+   MOBILE NAVIGATION
+================================= */
+
+@media (max-width: 500px) {
+
+    nav {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Show hamburger */
+    .hamburger {
+        display: flex;
+    }
+
+    /* Hide navigation links initially */
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        flex-direction: column;
+        gap: 0;
+
+        background-color: #242B30;
+        padding: 10px 0;
+    }
+
+    /* Show links when checkbox is checked */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    /* Individual navigation links */
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px;
+    }
+
+    .nav-links a:hover {
+        background-color: #39434A;
+    }
+
+}
+
